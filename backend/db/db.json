@@ -1,0 +1,44 @@
+{
+  "users": [
+    {
+      "id": "a000dcca-a6bb-42a3-82a4-07efd81b68fb",
+      "name": "Crestine Lacno",
+      "email": "lacno@gmail.com",
+      "password": "$2a$10$DTSt4rMPuFRMqQl.cIZ00u.bkBHjP/Hg8k7Pttd6PXH8FA5YLpsue",
+      "createdAt": "2026-05-12T08:11:56.552Z"
+    }
+  ],
+  "goals": [
+    {
+      "id": "1692207f-5a31-49c0-bd49-6b7678f5ecec",
+      "userId": "a000dcca-a6bb-42a3-82a4-07efd81b68fb",
+      "title": "hatdog",
+      "desc": "for everyone",
+      "targetAmount": 1000,
+      "savedAmount": 1000,
+      "deadline": "2026-05-28",
+      "completed": true,
+      "createdAt": "2026-05-12T08:12:40.698Z"
+    }
+  ],
+  "activity": [
+    {
+      "id": "3890361f-7f36-4c0d-86fd-77b2e56872cd",
+      "userId": "a000dcca-a6bb-42a3-82a4-07efd81b68fb",
+      "goalId": "1692207f-5a31-49c0-bd49-6b7678f5ecec",
+      "goalTitle": "hatdog",
+      "amount": 100,
+      "note": "kawat ni",
+      "timestamp": "2026-05-12T08:13:14.324Z"
+    },
+    {
+      "id": "b0d32db1-840d-441c-b1bf-b1d8ded05054",
+      "userId": "a000dcca-a6bb-42a3-82a4-07efd81b68fb",
+      "goalId": "1692207f-5a31-49c0-bd49-6b7678f5ecec",
+      "goalTitle": "hatdog",
+      "amount": 900,
+      "note": "",
+      "timestamp": "2026-05-12T10:05:26.731Z"
+    }
+  ]
+}
